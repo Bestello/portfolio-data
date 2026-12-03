@@ -1,4 +1,4 @@
-# How Motorola Buds Communicate: Inside the Moto Buds 2 Fusion
+
 
 Motorola's companion app talks to its earbuds over Classic Bluetooth RFCOMM and BLE GATT. If you connect to a hardcoded RFCOMM channel like port `28`, your script might work on one `XT2643-2` firmware build and fail with `ECONNREFUSED` on the next. The companion app avoids that trap through Service Discovery Protocol (SDP) resolution, CRC32-framed packets, and a shared 94-opcode registry.
 
