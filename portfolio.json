@@ -53,6 +53,14 @@
   ],
   "blogs": [
     {
+      "id": "b0",
+      "title": "How Motorola Buds Communicate: Moto Buds 2 Fusion",
+      "description": "How Motorola's companion app discovers RFCOMM channels over SDP, frames CRC32 packets, and controls the XT2643-2 (moto buds 2 fusion).",
+      "date": "2026-12-03",
+      "tags": ["BLUETOOTH", "PROTOCOL", "EMBEDDED"],
+      "markdownUrl": "posts/moto-buds-protocol.md"
+    },
+    {
       "id": "b1",
       "title": "Reverse-Engineering Nothing Earbuds: Bluetooth RFCOMM & Dank Material Shell",
       "description": "[In the Works] Technical breakdown of sniffing Nothing & CMF audio protocol packets, building a lightweight Python daemon, and designing a native QML companion widget.",
